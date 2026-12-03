@@ -1,0 +1,6 @@
+{
+  "name": "VeriNokos — Layanan Nokos WhatsApp & Centang Biru Resmi",
+  "description": "Penyedia nomor kosong WhatsApp terdedikasi dan jasa verifikasi resmi lencana centang biru Meta Business untuk bisnis di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
